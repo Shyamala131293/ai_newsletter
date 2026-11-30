@@ -5,11 +5,11 @@ async function fetchArticles(startDate) {
     'https://newsapi.ai/api/v1/article/getArticles',
     {
       params: {
-        apiKey: process.env.NEWS_API_KEY,
+        apiKey: '2c487246-bfc3-4973-9803-ec814ce8a509',
         keyword: 'AI technology',
         lang: 'eng',
         isDuplicate: false,
-        date: startDate,
+        dateEnd: startDate,
       },
     }
   );
