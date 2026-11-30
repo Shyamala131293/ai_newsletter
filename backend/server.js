@@ -83,3 +83,6 @@ app.post('/api/send-email', async (req, res) => {
     res.status(500).json({ error: 'Send email failed' });
   }
 });
+
+const port = process.env.PORT || 4000;
+app.listen(port, '0.0.0.0', () => console.log(`Listening on ${port}`));
